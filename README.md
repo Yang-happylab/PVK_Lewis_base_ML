@@ -4,7 +4,7 @@
 
 Machine-learning workflows for calibrating, modeling, interpreting, and screening Lewis-base additives for perovskites.
 
-This repository accompanies a manuscript under review. Citation and DOI information will be updated after publication.
+This repository accompanies the [article published in *Nature*](https://doi.org/10.1038/s41586-026-11536-x).
 
 ## Repository layout
 
@@ -269,5 +269,6 @@ This project is licensed under the MIT License; see [LICENSE](LICENSE).
 
 If you use this code, please cite the associated paper:
 
-> Author names. *Title of the paper*. Journal, year (under review).
+> Zhang, Z., Sun, P., Li, J. *et al.* Descriptor-guided coordination engineering for perovskite–CIGS tandems. *Nature* (2026). <https://doi.org/10.1038/s41586-026-11536-x>
+>
 > Code: [https://github.com/Yang-happylab/PVK_Lewis_base_ML](https://github.com/Yang-happylab/PVK_Lewis_base_ML)

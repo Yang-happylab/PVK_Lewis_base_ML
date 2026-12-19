@@ -4,7 +4,7 @@
 
 本项目提供一套用于钙钛矿路易斯碱添加剂校正、建模、解释与筛选的机器学习流程。
 
-本仓库对应一篇正在审稿的文章，论文发表后将补充引用信息与 DOI。
+本仓库对应的[论文](https://doi.org/10.1038/s41586-026-11536-x)已在 *Nature* 在线发表。
 
 ## 仓库结构
 
@@ -269,5 +269,6 @@ python device_score_validation.py --R01
 
 如使用本项目，请引用对应论文：
 
-> 作者姓名，*论文标题*，期刊，年份（审稿中）。
+> Zhang, Z., Sun, P., Li, J. *et al.* Descriptor-guided coordination engineering for perovskite–CIGS tandems. *Nature* (2026). <https://doi.org/10.1038/s41586-026-11536-x>
+>
 > 代码：[https://github.com/Yang-happylab/PVK_Lewis_base_ML](https://github.com/Yang-happylab/PVK_Lewis_base_ML)
